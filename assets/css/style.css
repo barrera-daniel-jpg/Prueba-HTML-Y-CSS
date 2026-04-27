@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --color-vino: #6c1515;
+    --color-gris: #2a2a2a;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    color: #f5f5f5;
+    line-height: 1.5;
+
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+main {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+section{
+    margin: 3rem 0;
+}
+
+h1, h2, h3 {
+    margin-bottom: 1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 10px;
+}
+#one {
+    display: flex;
+    justify-content: space-between;
+    background-color: #0b0b0f;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    position: relative;
+
+}
+
+.title {
+    font-size: 30px;
+    text-transform: uppercase;
+}
+.img-two{
+    position: relative;
+    background-image: url('/assets/img/img-9.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 150px 40px;
+    overflow: hidden;
+}
+.btn {
+    background-color: var(--color-vino);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.7rem 1.4rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+/* Puedes usar esto si quieres centrar contenido */
+.container {
+    margin: 0 auto;
+    display: flex;
+    background-color: #0b0b0f;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border: 0%;
+    
+}
+.logo {
+    width: 150px;
+    display: flex;
+    padding: 0 auto;
+    border: 10px;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style: none;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+}
+
+
+table {
+    width: 50%;
+    text-align: center;
+    color: #ffffff;
+    background-color: var(--color-vino);
+    border-color: #ffffff;
+
+    
+}
+table td{
+    border: solid 1px;
+}
+
+#events {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-gris);
+    width: 100%;
+    padding: 20px;
+}
+#events button {
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    padding: 8px;
+    cursor: pointer;
+    align-self: flex-start;
+    
+}
+
+#about {
+    display: flex;
+    flex-direction: column;
+    background-color:#0b0b0f
+}
+
+
+.about__content {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.about__content h2 {
+    text-align: center;
+}
+
+.about__content img {
+    width: 20%;
+    height:auto;
+    border-radius: 8px;
+    display: flex;
+}
+
+.about__content p {
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+article {
+    font-size: 1rem;
+    line-height: 1.7;
+    list-style: none;
+
+}
+article ul li {
+    list-style: none;
+}
+#media {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.imagen {
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    position: relative;
+    background-color:#000;
+}
+
+.imagen ul {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    animation: cambio 7s infinite ease;
+}
+
+.imagen li {
+    width: 33.333%;
+    height: 100%;
+    padding: 10px;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+@keyframes cambio {
+    0%,  25% { margin-left: 0%; }
+    33%, 58% { margin-left: -100%; }
+    66%, 91% { margin-left: -200%; }
+    100%      { margin-left: 0%; }
+}
+
+
+@media (max-width: 768px) {
+    * {
+        margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    }
+
+    body {
+        font-size: 14px;
+    }
+
+    main {
+        width: 100%;
+    }
+    body {
+    flex-direction: column;
+    }
+
+    
+    #one {
+    justify-content: center;
+    gap: 1rem;
+    }
+
+
+    .imagen {
+    height: 220px;
+    }
+
+
+#contact {
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto;
+    list-style: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 9px;
+    list-style: none;
+}
+ul.social {
+    justify-content: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 2%;
+}
+p.social {
+    gap: 2rem;
+    margin: 2%;
+}

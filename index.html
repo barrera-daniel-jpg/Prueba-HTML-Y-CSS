@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Shattered Riffs</title>
+    <link rel="shortcut icon" href="./assets/icons/logo.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="one">
+        <div class="container header__content">
+            <img src="assets/icons/logo.png" alt="logo de la banda" class="logo">
+            <h1 class="logo">Shattered Riffs</h1>
+
+            <!-- Nav for desktop / hamburger for mobile -->
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#media">Media</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Hint for JS (optional extra points) -->
+            <!-- <button class="menu-toggle">☰</button> -->
+        </div>
+    </header>
+
+    <div class="img-two">
+<!-- HERO -->
+        <section class="cta">
+            <div class="cta-img">
+                <span class="title"><h2>Rock the Night - Upcoming Tour</h2></span>
+                <a href="#events" class="btn">View Events</a>
+            </div>
+        </section>
+    </div>
+        
+
+        <main>
+        <!-- EVENTS -->
+        <section id="events" class="events container">
+            <h2>Upcoming Events</h2>
+
+            <!-- Extra points: table -->
+            <table class="events__table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>City</th>
+                        <th>Venue</th>
+                        <th>Tickets</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>15 May</td>
+                        <td>Madrid</td>
+                        <td>Sala Sol</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                    <tr>
+                        <td>18 May</td>
+                        <td>Barcelona</td>
+                        <td>Razzmatazz</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                    <tr>
+                        <td>22 May</td>
+                        <td>Valencia</td>
+                        <td>Moon Club</td>
+                        <td><button>Buy</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="about container">
+            <h2>About the Band</h2>
+
+            <div class="about__content">
+                <img src="./assets/img/img-1.jpg" alt="Band photo">
+
+                <article>
+                    <p>
+                        Shattered Riffs is a high-energy rock band known for powerful live performances
+                        and raw sound.
+                    </p>
+
+                    <!-- Required list -->
+                    <h3>Our Influences</h3>
+                    <ul>
+                        <li>Classic Rock</li>
+                        <li>Hard Rock</li>
+                        <li>Alternative</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- MEDIA -->
+        <section id="media" class="media container">
+            <h2 class="title">Multimedia</h2>
+            <div class="imagen">
+                <ul>
+                    <li><img src="/assets/img/img-2.jpg" alt=""></li>
+                    <li><img src="/assets/img/img-3.jpg" alt=""></li>
+                    <li><img src="/assets/img/img-4.jpg" alt=""></li>
+                    <li><img src="/assets/img/img-5.jpg" alt=""></li>
+                    <li><img src="/assets/img/img-6.jpg" alt=""></li>
+                    <li><img src="/assets/img/img-7.jpg" alt=""></li>
+                    <li><img src="/assets/img/img-9.jpg" alt=""></li>
+                </ul>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="footer">
+        <div class="container footer__content">
+            <p class="social">© <span id="year"></span> Shattered Riffs</p>
+
+            <!-- Another possible list -->
+            <ul class="social">
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">Spotify</a></li>
+                <li><a href="#">YouTube</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
