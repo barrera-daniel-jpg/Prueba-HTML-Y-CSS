@@ -59,7 +59,7 @@ h1, h2, h3 {
 }
 .img-two{
     position: relative;
-    background-image: url('/assets/img/img-9.jpg');
+    background-image: url("/Prueba-HTML-Y-CSS/assets/img/img-9.jpg");
     background-size: cover;
     background-position: center;
     text-align: center;
